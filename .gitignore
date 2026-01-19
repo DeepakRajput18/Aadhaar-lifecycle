@@ -1,0 +1,8 @@
+# Large data files
+*.csv
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+
